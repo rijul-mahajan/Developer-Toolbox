@@ -2985,6 +2985,21 @@
     "bookmarked": false
   },
   {
+    "id": 526,
+    "name": "Agent QA",
+    "description": "Authors and runs natural-language regression tests for web, Android, and iOS. The package has no software fee; configured providers may charge.",
+    "category": "testing",
+    "logo": "🤖",
+    "url": "https://github.com/vostride/agent-qa",
+    "badges": [
+      "AI Testing",
+      "Web & Mobile",
+      "Natural Language"
+    ],
+    "price": "free",
+    "bookmarked": false
+  },
+  {
     "id": 200,
     "name": "Docker",
     "description": "Platform for developing, shipping, and running applications using containerization technology.",
